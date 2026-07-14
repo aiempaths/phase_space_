@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rigor-toolkit"
+version = "0.1.0"
+description = "Honest grading for timestamped predictions: episode dedup, resolution-at-horizon, explicit named baselines, binomial power math, and one computed verdict that every consumer reads and none re-derives."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[tool.setuptools]
+packages = ["rigor_toolkit"]
